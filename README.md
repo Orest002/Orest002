@@ -2,15 +2,16 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00FF41&height=210&section=header&text=Aliasgar%20Fatullayev&fontColor=00FF41&fontSize=48&desc=Aspiring%20Penetration%20Tester%20%C2%B7%20Founder%20of%20Vision%20Voice%20Assist&descSize=17&descAlignY=64&animation=fadeIn" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00FF41&height=210&section=header&text=Aliasgar%20Fatullayev&fontColor=00FF41&fontSize=48&desc=Aspiring%20SOC%20Analyst%20%C2%B7%20RHCSA%20Certified%20%C2%B7%20Founder%20of%20Vision%20Voice%20Assist&descSize=17&descAlignY=64&animation=fadeIn" width="100%" alt="header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=%24+whoami;Offensive+Security+Researcher+in+the+making;Web+%7C+Active+Directory+%7C+Linux+PrivEsc;Founder+of+Vision+Voice+Assist;Security+%C2%B7+AI+%C2%B7+Assistive+Tech;I+build+tools+that+break+things.;Hello%2C+friend." alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=%24+whoami;Aspiring+SOC+Analyst+%7C+Blue+Team;RHCSA+Certified+%7C+BTL1+in+progress;I+build+tools+to+understand+attacks.;Then+I+learn+to+detect+them.;Founder+of+Vision+Voice+Assist;Hello%2C+friend." alt="typing" />
 
 <p>
   <a href="https://github.com/Orest002/CYBER-ARSENAL"><img src="https://img.shields.io/badge/CYBER--ARSENAL-5_tools-00FF41?style=flat-square&labelColor=0D1117" alt="CYBER-ARSENAL"/></a>
   <a href="https://visionvoiceassist.netlify.app"><img src="https://img.shields.io/badge/Vision_Voice_Assist-live_prototype-00FF41?style=flat-square&labelColor=0D1117" alt="Vision Voice Assist"/></a>
   <a href="https://medium.com/@eliesgerfetullayev"><img src="https://img.shields.io/badge/Medium-writing-00FF41?style=flat-square&labelColor=0D1117&logo=medium&logoColor=white" alt="Medium"/></a>
-  <img src="https://img.shields.io/badge/eJPTv2-in_progress-FFB000?style=flat-square&labelColor=0D1117" alt="eJPT in progress"/>
+  <img src="https://img.shields.io/badge/RHCSA-certified-00FF41?style=flat-square&labelColor=0D1117&logo=redhat&logoColor=white" alt="RHCSA certified"/>
+<img src="https://img.shields.io/badge/BTL1-in_progress-FFB000?style=flat-square&labelColor=0D1117" alt="BTL1 in progress"/>
   <img src="https://img.shields.io/badge/based_in-Baku,_Azerbaijan-00FF41?style=flat-square&labelColor=0D1117" alt="Baku"/>
 </p>
 
@@ -25,26 +26,27 @@ orest@kali:~$ whoami
 Əliəsgər Fətullayev — a.k.a. Orest
 
 orest@kali:~$ cat focus.txt
-web application exploitation · active directory attack paths · linux privilege escalation
+soc operations · siem & log analysis · incident response · linux (rhel)
 
 orest@kali:~$ cat building.txt
-CYBER-ARSENAL (offensive-security tools) · Vision Voice Assist (assistive AI glasses) · JARVIS-Ultimate (offline AI assistant)
+CYBER-ARSENAL (security tools) · Vision Voice Assist (assistive AI glasses) · JARVIS-Ultimate (offline AI assistant)
 
 orest@kali:~$ cat motto.txt
-"hack the planet. then document it properly."
+"understand the attack. detect it. document it properly."
 ```
 
-**Salam!** I'm **Əliəsgər** — also known as **Orest** — a high-school student in Baku on a chemistry–biology track, and an aspiring **penetration tester**.
+**Salam!** I'm **Əliəsgər** — also known as **Orest** — a 15-year-old high-school student in Baku on a chemistry–biology track, working toward a career as a **SOC analyst**.
 
-My focus is **offensive security**. I build my own tools because the fastest way to truly understand a system is to try to break it — then document it so the fix is undeniable.
+I'm **RHCSA certified** and finishing the **Blue Team training program at LogAcademy**: SOC operations, SIEM, log analysis, alert triage and incident response. I build my own security tools, because the best way to detect an attack is to understand exactly how it works — and then document everything so the evidence is undeniable.
 
-I'm also the **founder of [Vision Voice Assist](https://visionvoiceassist.netlify.app)** — AI-powered assistive glasses that give sight a voice. Building real products taught me how systems are made; security is where I learned how they fall apart. I want to spend my career on the second half.
+I'm also the **founder of [Vision Voice Assist](https://visionvoiceassist.netlify.app)** — AI-powered assistive glasses that give sight a voice.
 
-- 🔭 Currently grinding toward **eJPT → CPTS → OSCP**
-- 🧠 Learning: Active Directory attack chains, malware analysis, exploit development
-- 🛠️ Building: my **CYBER-ARSENAL** of offensive-security tools
+- 🛡️ Currently: **BTL1 (Blue Team Level 1)** in progress · LogAcademy Blue Team program (Dec 2026)
+- 🧠 Learning: SIEM detections, Active Directory attacks and how to detect them, incident response
+- 🛠️ Building: my **CYBER-ARSENAL** of security tools
+- 🎯 Open to: **SOC / Blue Team internships** (summer or part-time)
 - 🌍 Based in Baku · aiming to study & work abroad
-- 💬 Ask me about pentesting, Linux, or assistive AI
+- 💬 Ask me about SOC work, Linux, or assistive AI
 
 ---
 
@@ -126,8 +128,11 @@ I'm also the **founder of [Vision Voice Assist](https://visionvoiceassist.netlif
 
 ```text
 Achieved ──────────────────────────────────────────────────────
+  ✔  RHCSA    Red Hat Certified System Administrator   Red Hat
   ✔  Cisco Networking Academy   ×2                     Cisco
 In progress ───────────────────────────────────────────────────
+  ▶  BTL1     Blue Team Level 1                        Security Blue Team
+  ▶  Blue Team Training Program                       LogAcademy
   ▶  eJPTv2   Junior Penetration Tester               INE Security
 Roadmap ───────────────────────────────────────────────────────
   ○  CPTS     Certified Penetration Testing Specialist Hack The Box
@@ -146,6 +151,9 @@ Roadmap ────────────────────────
 
 <br/>
 
+![SOC Operations](https://img.shields.io/badge/SOC_Operations-0b0b0b?style=flat-square)
+![SIEM](https://img.shields.io/badge/SIEM_%26_Log_Analysis-0b0b0b?style=flat-square)
+![Incident Response](https://img.shields.io/badge/Incident_Response-0b0b0b?style=flat-square)
 ![Web Exploitation](https://img.shields.io/badge/Web_Exploitation-0b0b0b?style=flat-square)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-0b0b0b?style=flat-square)
 ![Recon & OSINT](https://img.shields.io/badge/Recon_&_OSINT-0b0b0b?style=flat-square)
